@@ -17,12 +17,7 @@
     },
     "web": {
       "bundler": "metro"
-    },
-    "plugins": [
-      "expo-router"
-    ],
-    "experiments": {
-      "typedRoutes": true
+    }
     }
   }
-}
+
